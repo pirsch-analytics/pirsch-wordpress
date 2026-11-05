@@ -2,9 +2,9 @@
 Contributors: m5blum
 Tags: pirsch, analytics, server-side, web
 Requires at least: 5.9
-Tested up to: 6.8
+Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 2.1.1
+Stable tag: 2.2.1
 License: MIT
 License URI: https://github.com/pirsch-analytics/pirsch-wordpress/blob/master/LICENSE
 
@@ -25,17 +25,21 @@ For more information, please read our [documentation](https://docs.pirsch.io/).
 Please refer to our website for our [terms and conditions](https://pirsch.io/terms) and [privacy policy](https://pirsch.io/privacy). Responsible for this plugin is [Emvi Software GmbH](https://pirsch.io/legal).
 
 == Screenshots ==
- 
+
 1. Embed the Pirsch Analytics dashboard right into WordPress.
 2. A simple and easy to use configuration page for your privacy-friendly web analytics.
 
 == Changelog ==
 
+= 2.2.1 =
+
+- updated tested WordPress version to 7.1
+
 = 2.2.0 =
 
-* removed loopback to check for non-existing pages (404)
-* honor ingore_logged_in and path_filter for snippets
-* added snippet tracking note to the UI
+- removed loopback to check for non-existing pages (404)
+- honor ingore_logged_in and path_filter for snippets
+- added snippet tracking note to the UI
 
 = 2.1.1 =
 
