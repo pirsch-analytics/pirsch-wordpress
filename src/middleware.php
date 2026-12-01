@@ -3,7 +3,8 @@ const PIRSCH_FILTER_REGEX_PREFIX = 'regex:';
 
 function pirsch_analytics_middleware() {
 	try {
-		if (empty(get_option('pirsch_analytics_disabled')) &&
+		if (!pirsch_analytics_is_disabled() &&
+			!apply_filters('pirsch_analytics_disable_server_side_tracking', false) &&
 			!pirsch_analytics_ignore_logged_in_user() &&
 			!pirsch_analytics_is_wp_site() &&
 			!pirsch_analytics_is_excluded()) {
@@ -50,6 +51,10 @@ function pirsch_analytics_middleware() {
 	} catch(Exception $e) {
 		error_log('Pirsch plugin error: '.$e->getMessage());
 	}
+}
+
+function pirsch_analytics_is_disabled() {
+	return (bool) apply_filters('pirsch_analytics_disabled', !empty(get_option('pirsch_analytics_disabled')));
 }
 
 function pirsch_analytics_ignore_logged_in_user() {

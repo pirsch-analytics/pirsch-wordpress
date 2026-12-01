@@ -4,7 +4,7 @@ Tags: pirsch, analytics, server-side, web
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 2.2.1
+Stable tag: 2.3.0
 License: MIT
 License URI: https://github.com/pirsch-analytics/pirsch-wordpress/blob/master/LICENSE
 
@@ -30,6 +30,10 @@ Please refer to our website for our [terms and conditions](https://pirsch.io/ter
 2. A simple and easy to use configuration page for your privacy-friendly web analytics.
 
 == Changelog ==
+
+= 2.3.0 =
+
+- other plugins can now disable this plugin using apply_filters()
 
 = 2.2.1 =
 

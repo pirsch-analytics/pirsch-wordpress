@@ -2,7 +2,7 @@
 function pirsch_analytics_snippet() {
     $ic = get_option('pirsch_analytics_identification_code');
 
-    if (empty(get_option('pirsch_analytics_disabled')) &&
+    if (!pirsch_analytics_is_disabled() &&
         !empty($ic) &&
         !empty(get_option('pirsch_analytics_add_script')) &&
         !pirsch_analytics_ignore_logged_in_user() &&
